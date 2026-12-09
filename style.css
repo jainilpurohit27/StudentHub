@@ -1,0 +1,136 @@
+/* ============================================================
+   StudentHub · TechNova Innovations
+   Base styles
+   Layout, auth screens, dashboard, cards, forms, plans.
+   ============================================================ */
+
+:root{--navy:#1e1b4b;--blue:#1a5ff0;--cyan:#1fb6f2;--purple:#9b4df0;--orange:#ed7b2d;--ink:#1d1a3a;--muted:#6e6b8a;--bg:#f4f0fc;--line:#e7e1f5;--white:#fff;--green:#15966a;--orange:#ef9b36;--shadow:0 16px 45px rgba(76,45,160,.12)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--ink);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.hidden{display:none!important}.muted{color:var(--muted)}.small{font-size:12px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.4px}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#9b4df0,#1a5ff0 55%,#1fb6f2);display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px;box-shadow:0 7px 18px #1a5ff044}.brand span em{display:block;font-style:normal;font-size:10px;letter-spacing:1.5px;color:#8e8aab;font-weight:700;margin-top:2px}
+.btn{padding:12px 18px;border-radius:12px;font-weight:700;transition:.2s}.primary{color:white;background:linear-gradient(110deg,var(--blue),#7b5cf2);box-shadow:0 8px 18px #1a5ff033}.primary:hover{transform:translateY(-1px);box-shadow:0 12px 24px #1a5ff044}.soft{background:#efe8fd;color:var(--blue)}.outline{background:#fff;border:1px solid var(--line);color:var(--ink)}.danger{background:#fff0f0;color:#bd4545}.full{width:100%}
+.screen{min-height:100vh}.splash{background:radial-gradient(circle at 15% 15%,#7c3aed 0,transparent 35%),linear-gradient(135deg,#4c1d95,#2457e6 58%,#1fb6f2);color:white;display:flex;align-items:center;justify-content:center;padding:30px;position:relative;overflow:hidden}.splash:before,.splash:after{content:"";position:absolute;border:1px solid #ffffff16;border-radius:50%;width:560px;height:560px;right:-130px;top:-170px}.splash:after{width:760px;height:760px;right:-230px;top:-270px}.splash-inner{text-align:center;z-index:1;max-width:620px}.splash .brand{justify-content:center;font-size:21px;margin-bottom:42px}.splash .brandmark{width:74px;height:74px;font-size:30px;border-radius:24px}.splash h1{font-size:clamp(38px,6vw,62px);line-height:1.03;margin:0 0 15px;letter-spacing:-2px}.splash p{color:#e3dcff;font-size:17px;line-height:1.6}.splash .btn{margin-top:22px;padding:15px 28px}.tagline{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#a5ecff;font-weight:800}
+.auth-wrap{min-height:100vh;display:grid;grid-template-columns: minmax(300px, .85fr) 1.15fr;background:#fff}.auth-aside{background:linear-gradient(145deg,#5b21b6,#2563eb 65%,#22b8f0);color:#fff;padding:54px;display:flex;flex-direction:column;justify-content:space-between}.auth-aside h2{font-size:42px;line-height:1.08;letter-spacing:-1.5px;max-width:420px}.auth-aside p{color:#e6defe;line-height:1.7;max-width:410px}.aside-pills{display:flex;gap:8px;flex-wrap:wrap}.aside-pills span{border:1px solid #ffffff33;border-radius:50px;padding:8px 12px;font-size:12px;color:#f0eaff}.auth-main{display:flex;align-items:center;justify-content:center;padding:36px}.panel{width:min(100%,560px)}.panel h2{font-size:30px;letter-spacing:-.8px;margin:10px 0}.panel>p{color:var(--muted);margin-top:0}.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}.role{padding:20px 12px;border:1.5px solid var(--line);border-radius:17px;background:#fff;text-align:center;transition:.2s}.role:hover,.role.active{border-color:var(--blue);background:#f3edfe;box-shadow:0 8px 24px #1a5ff01a}.role .emoji{font-size:27px;display:block;margin-bottom:9px}.role strong{display:block}.role small{color:var(--muted);font-size:11px}
+.field{margin:14px 0}.field label{display:block;font-size:12px;font-weight:750;color:#45407a;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1px solid #ddd7ee;border-radius:11px;background:#fff;outline:none;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1a5ff01a}.field textarea{min-height:84px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.formgrid .wide{grid-column:1/-1}.stephead{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.step{font-size:11px;font-weight:800;color:var(--blue);background:#efe8fd;padding:7px 10px;border-radius:30px}.note{padding:12px 14px;border-radius:12px;background:#f3eefe;color:#4f4880;font-size:12px;line-height:1.55;margin:14px 0}.topline{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px}.topline .brand{font-size:16px}
+.app-shell{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.sidebar{background:#1456e0;color:#fff;padding:24px 16px;display:flex;flex-direction:column;min-height:100vh}.sidebar .brand{padding:4px 10px 28px}.sidebar .brandmark{width:38px;height:38px}.navlabel{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;color:#b4cdff;font-weight:800;padding:16px 12px 8px}.nav button{width:100%;display:flex;align-items:center;gap:12px;background:transparent;color:#d6e4ff;text-align:left;padding:12px;border-radius:10px;margin:2px 0;font-size:13px;font-weight:650}.nav button:hover,.nav button.active{background:#3b78f5;color:#fff}.nav .ico{width:20px;text-align:center;font-size:16px}.sidebottom{margin-top:auto;border-top:1px solid #ffffff1a;padding:18px 8px 0}.user-mini{display:flex;gap:10px;align-items:center}.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#f0b65a,#e87b8b);display:grid;place-items:center;color:#fff;font-weight:800}.main{padding:28px 34px;max-width:1500px;width:100%;margin:auto}.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}.header h1{font-size:27px;letter-spacing:-.8px;margin:0}.header p{margin:5px 0 0;color:var(--muted);font-size:13px}.header-actions{display:flex;align-items:center;gap:12px}.content{display:none}.content.active{display:block}.welcome{padding:28px 30px;border-radius:20px;background:linear-gradient(110deg,#7c3aed,#2f6df0 65%,#1fb6f2);color:#fff;display:flex;justify-content:space-between;align-items:center;overflow:hidden;position:relative}.welcome h2{font-size:25px;margin:0 0 8px}.welcome p{margin:0;color:#e3d9fc;font-size:13px}.welcome .orb{width:150px;height:150px;border-radius:50%;border:22px solid #ffffff1b;box-shadow:0 0 0 24px #ffffff0b;margin-right:35px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}.stat,.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 4px 15px #24375b06}.stat small{color:var(--muted);font-weight:650}.stat strong{display:block;font-size:25px;margin:7px 0 2px}.stat span{font-size:11px;color:var(--green)}.section-title{display:flex;justify-content:space-between;align-items:center;margin:26px 0 13px}.section-title h3{margin:0;font-size:17px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;text-align:left;min-height:150px;transition:.2s}.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.tile .tileico{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:20px;background:#efe8fd;margin-bottom:15px}.tile h4{margin:0 0 5px;font-size:14px}.tile p{font-size:11px;color:var(--muted);line-height:1.5;margin:0}.two-col{display:grid;grid-template-columns:1.3fr .7fr;gap:16px}.listrow{display:flex;align-items:center;justify-content:space-between;padding:13px 0;border-bottom:1px solid #ebe6f6;font-size:13px}.listrow:last-child{border:0}.pill{padding:5px 9px;border-radius:30px;font-size:10px;font-weight:800;background:#f0eafd;color:#5b3fc4}.pill.green{background:#e9f8f1;color:#16865f}.pill.orange{background:#fff5e8;color:#b9751d}.module-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.module-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.module-card h3{margin:0 0 6px;font-size:16px}.module-card p{font-size:12px;color:var(--muted);line-height:1.55}.module-card .btn{margin-top:8px}.table{width:100%;border-collapse:collapse;font-size:12px}.table th{text-align:left;color:#847fa3;font-size:10px;text-transform:uppercase;letter-spacing:.7px;padding:12px;border-bottom:1px solid var(--line)}.table td{padding:13px 12px;border-bottom:1px solid #ece7f6}.plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.plan{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px}.plan.featured{border:2px solid var(--blue);box-shadow:0 10px 28px #1a5ff01c}.plan h3{margin:0}.price{font-size:26px;font-weight:850;margin:13px 0 4px}.plan ul{padding-left:17px;color:var(--muted);font-size:12px;line-height:2.1;min-height:95px}.toast{position:fixed;bottom:22px;right:22px;background:#1e1b4b;color:#fff;padding:13px 17px;border-radius:12px;box-shadow:var(--shadow);z-index:20;font-size:13px}.mobilebar{display:none}
+@media(max-width:900px){.app-shell{grid-template-columns:76px 1fr}.sidebar{padding:18px 9px}.sidebar .brand span,.navlabel,.nav button .navtxt,.sidebottom .usertext{display:none}.sidebar .brand{justify-content:center;padding:4px 0 25px}.nav button{justify-content:center}.sidebottom{padding:14px 0}.user-mini{justify-content:center}.main{padding:24px 20px}.stats,.tiles{grid-template-columns:repeat(2,1fr)}.plan-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.auth-wrap{display:block}.auth-aside{display:none}.auth-main{padding:24px 18px;min-height:100vh;align-items:flex-start}.role-grid{gap:7px}.role{padding:16px 6px}.formgrid{grid-template-columns:1fr}.formgrid .wide{grid-column:auto}.app-shell{display:block;padding-bottom:64px}.sidebar{display:none}.main{padding:20px 15px}.header h1{font-size:22px}.welcome{padding:22px}.welcome .orb{display:none}.stats{grid-template-columns:repeat(2,1fr)}.tiles,.module-grid{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}.plan-grid{grid-template-columns:1fr 1fr}.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;background:#1456e0;justify-content:space-around;padding:8px;z-index:10}.mobilebar button{background:transparent;color:#ddd1fa;font-size:10px}.mobilebar span{display:block;font-size:18px}.header-actions .btn{padding:9px 11px;font-size:11px}}
+
+.brand-logo{width:58px;height:58px;object-fit:contain;background:#fff;border-radius:13px;padding:3px;box-shadow:0 5px 18px #3b1d8f22}
+.splash .brand-logo{width:104px;height:104px;border-radius:20px;padding:5px}
+.auth-aside .brand-logo{width:62px;height:62px}
+.sidebar .brand-logo{width:45px;height:45px;border-radius:11px;padding:2px}
+.brand span{font-size:17px}.brand span em{font-size:9px}
+.splash .brand{font-size:20px}
+.welcome{background:linear-gradient(115deg,#9b4df0 0%,#2563eb 55%,#1fb6f2 100%);box-shadow:0 18px 36px #7c3aed33}
+.stat,.card,.module-card,.tile,.plan{box-shadow:0 8px 26px rgba(76,45,160,.05)}
+.tile{border-radius:18px}.module-card{border-radius:18px}
+.sidebar{background:linear-gradient(180deg,#1a63f2,#0c3fc2)}
+.nav button{padding:13px;border-radius:12px}
+.nav button.active{background:linear-gradient(100deg,#ffffff2b,#ffffff1f);box-shadow:inset 3px 0 #ffffff}
+.header{padding-bottom:17px;border-bottom:1px solid #e8e2f4}
+.btn{letter-spacing:.05px}
+
+
+/* ============================================================
+   StudentHub · TechNova Innovations
+   3D effects
+   Tilt, depth, glow and animation styles.
+   ============================================================ */
+
+/* ===== 3D EXPERIENCE LAYER ===== */
+html.fx3d body{overflow-x:hidden}
+/* floating 3D scene */
+.scene-wrap{position:absolute;inset:0;overflow:hidden;pointer-events:none;perspective:1100px;z-index:0}
+.scene3d{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--px,0deg)) rotateY(var(--py,0deg));transition:transform .25s ease-out}
+.obj{position:absolute;transform-style:preserve-3d;transform:translateZ(var(--z,0px))}
+.bob{transform-style:preserve-3d;animation:bob var(--bd,7s) ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes bob{0%,100%{transform:translateY(0) rotateZ(0)}50%{transform:translateY(-26px) rotateZ(4deg)}}
+.cube{position:relative;width:var(--s);height:var(--s);transform-style:preserve-3d;animation:cubeSpin var(--d,16s) linear infinite}
+.cube i{position:absolute;inset:0;border-radius:14%;background:linear-gradient(135deg,rgba(255,255,255,.42),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.5);box-shadow:inset 0 0 22px rgba(255,255,255,.22),0 0 18px rgba(160,120,255,.25)}
+.cube i:nth-child(1){transform:translateZ(calc(var(--s)/2))}
+.cube i:nth-child(2){transform:rotateY(180deg) translateZ(calc(var(--s)/2))}
+.cube i:nth-child(3){transform:rotateY(90deg) translateZ(calc(var(--s)/2))}
+.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}
+.cube i:nth-child(5){transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
+.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
+@keyframes cubeSpin{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(340deg) rotateY(360deg)}}
+.sphere{width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 30% 26%,#fff 0,rgba(255,255,255,.9) 6%,var(--c1) 34%,var(--c2) 100%);box-shadow:inset -14px -18px 34px rgba(20,0,70,.38),0 26px 44px rgba(25,10,90,.35)}
+.ring3{width:var(--s);height:var(--s);border-radius:50%;border:calc(var(--s)/9) solid rgba(255,255,255,.3);box-shadow:0 0 30px rgba(130,190,255,.35),inset 0 0 20px rgba(255,255,255,.2);animation:ringSpin var(--d,12s) linear infinite}
+@keyframes ringSpin{from{transform:rotateX(68deg) rotateZ(0)}to{transform:rotateX(68deg) rotateZ(360deg)}}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:blobMove 14s ease-in-out infinite alternate}
+@keyframes blobMove{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,50px) scale(1.25)}}
+.splash-inner,.auth-aside>*{position:relative;z-index:2}
+.auth-aside{position:relative;overflow:hidden}
+.splash h1{text-shadow:0 2px 0 #7c3aed66,0 6px 0 #5b21b655,0 14px 30px #1e1b4b77;animation:titleFloat 5s ease-in-out infinite}
+@keyframes titleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.splash-inner .brand-logo{animation:logoFlip 7s ease-in-out infinite;transform-style:preserve-3d}
+@keyframes logoFlip{0%,70%,100%{transform:perspective(500px) rotateY(0)}85%{transform:perspective(500px) rotateY(360deg)}}
+.brand-logo{transition:transform .6s}.brand-logo:hover{transform:perspective(500px) rotateY(360deg) scale(1.08)}
+/* 3D raised buttons */
+html.fx3d .btn.primary{background:linear-gradient(110deg,#1a5ff0,#7b5cf2);box-shadow:0 6px 0 #0f3db5,0 14px 26px #1a5ff055;transition:transform .15s,box-shadow .15s}
+html.fx3d .btn.primary:hover{transform:translateY(-2px);box-shadow:0 8px 0 #0f3db5,0 18px 30px #1a5ff066}
+html.fx3d .btn.primary:active{transform:translateY(5px);box-shadow:0 1px 0 #0f3db5,0 4px 10px #1a5ff044}
+html.fx3d .btn.outline,html.fx3d .btn.soft{box-shadow:0 4px 0 #ddd7ee,0 10px 18px #4c2da01a;transition:transform .15s,box-shadow .15s}
+html.fx3d .btn.outline:hover,html.fx3d .btn.soft:hover{transform:translateY(-2px)}
+html.fx3d .btn.outline:active,html.fx3d .btn.soft:active{transform:translateY(3px);box-shadow:0 1px 0 #ddd7ee}
+/* tilt cards */
+html.fx3d .card,html.fx3d .stat,html.fx3d .tile,html.fx3d .module-card,html.fx3d .plan,html.fx3d .role,html.fx3d .welcome{
+ transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(var(--tz,0px));
+ transform-style:preserve-3d;transition:transform .18s ease-out,box-shadow .3s,border-color .2s;will-change:transform}
+html.fx3d .card.tilting,html.fx3d .stat.tilting,html.fx3d .tile.tilting,html.fx3d .module-card.tilting,html.fx3d .plan.tilting,html.fx3d .role.tilting,html.fx3d .welcome.tilting{--tz:16px;box-shadow:0 30px 55px rgba(76,45,160,.22),0 8px 0 rgba(155,77,240,.08)}
+html.fx3d .card.tilting,html.fx3d .stat.tilting,html.fx3d .tile.tilting,html.fx3d .module-card.tilting,html.fx3d .plan.tilting,html.fx3d .role.tilting{background-image:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(155,77,240,.13),transparent 58%)}
+html.fx3d .tile:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(var(--tz,0px))}
+html.fx3d .card:not(.tilting),html.fx3d .stat:not(.tilting){box-shadow:0 2px 0 #fff inset,0 10px 24px rgba(76,45,160,.08),0 2px 0 #e7e1f5}
+/* 3D orb in welcome banner */
+.welcome{perspective:900px}
+.orb{position:relative;transform-style:preserve-3d;border:none!important;box-shadow:none!important;animation:orbFloat 6s ease-in-out infinite}
+.orb:before{content:"";position:absolute;inset:26px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#fff 0,#e9dcff 12%,#a77bff 45%,#4c1d95 100%);box-shadow:inset -8px -10px 20px rgba(20,0,70,.4),0 16px 30px rgba(20,0,70,.35)}
+.orb:after{content:"";position:absolute;inset:0;border-radius:50%;border:8px solid rgba(255,255,255,.4);animation:ringSpin 7s linear infinite}
+@keyframes orbFloat{0%,100%{transform:translateY(0) rotateY(0)}50%{transform:translateY(-12px) rotateY(18deg)}}
+/* entrance animations */
+@keyframes rise3d{from{opacity:0;transform:perspective(900px) translateY(36px) translateZ(-90px) rotateX(-16deg)}to{opacity:1}}
+.content.active>*{animation:rise3d .7s cubic-bezier(.2,.8,.2,1) backwards}
+.content.active>*:nth-child(2){animation-delay:.07s}.content.active>*:nth-child(3){animation-delay:.14s}.content.active>*:nth-child(4){animation-delay:.21s}.content.active>*:nth-child(n+5){animation-delay:.28s}
+@keyframes pop3d{from{opacity:0;transform:perspective(700px) translateZ(-120px) rotateY(-28deg) scale(.9)}to{opacity:1}}
+.content.active .stats>*,.content.active .tiles>*,.content.active .module-grid>*,.content.active .plan-grid>*,.content.active .two-col>*,.role-grid .role{animation:pop3d .65s cubic-bezier(.2,.8,.2,1) backwards}
+.stats>*:nth-child(2),.tiles>*:nth-child(2),.module-grid>*:nth-child(2),.plan-grid>*:nth-child(2),.two-col>*:nth-child(2),.role-grid .role:nth-child(2){animation-delay:.08s}
+.stats>*:nth-child(3),.tiles>*:nth-child(3),.module-grid>*:nth-child(3),.plan-grid>*:nth-child(3),.role-grid .role:nth-child(3){animation-delay:.16s}
+.stats>*:nth-child(4),.tiles>*:nth-child(4),.module-grid>*:nth-child(4){animation-delay:.24s}
+.tiles>*:nth-child(n+5),.module-grid>*:nth-child(n+5){animation-delay:.32s}
+@keyframes panelIn{from{opacity:0;transform:perspective(1100px) rotateY(16deg) translateX(40px)}to{opacity:1}}
+.panel{animation:panelIn .8s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes screenIn{from{opacity:0}to{opacity:1}}
+.screen:not(.hidden){animation:screenIn .6s ease backwards}
+/* sidebar depth */
+.sidebar{box-shadow:12px 0 40px rgba(12,63,194,.28)}
+.nav button{transition:transform .2s,background .2s,box-shadow .2s}
+.nav button:hover{transform:perspective(500px) translateZ(14px) translateX(5px);box-shadow:0 10px 20px rgba(0,20,100,.28)}
+.nav button.active{transform:perspective(500px) translateZ(10px) translateX(4px);box-shadow:0 10px 22px rgba(0,20,100,.32)}
+.avatar{box-shadow:0 6px 0 #c24a6b55,0 10px 18px #0003}
+@media(max-width:700px){.hide-sm{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+
+/* ============================================================
+   StudentHub · TechNova Innovations
+   Role themes
+   Mentor, fresher and admin colours; shared form fixes.
+   ============================================================ */
+
+body.role-mentor .sidebar{background:linear-gradient(180deg,#0f9d78,#0a5f55)!important;box-shadow:12px 0 40px rgba(10,95,85,.28)!important}
+body.role-mentor .welcome{background:linear-gradient(115deg,#0f9d78,#0d7fa6 60%,#2563eb)!important;box-shadow:0 18px 36px #0f9d7833!important}
+body.role-mentor .mobilebar{background:#0a6f62}
+body.role-mentor .btn.primary{background:linear-gradient(100deg,#0f9d78,#0d7fa6)!important;box-shadow:0 5px 0 #0a5f55!important}
+body.role-fresher .sidebar{background:linear-gradient(180deg,#7c3aed,#3b1a8c)!important;box-shadow:12px 0 40px rgba(76,29,149,.3)!important}
+body.role-fresher .welcome{background:linear-gradient(115deg,#ef7a2d,#c026d3 55%,#7c3aed)!important;box-shadow:0 18px 36px #c026d333!important}
+body.role-fresher .mobilebar{background:#4c1d95}
+body.role-fresher .btn.primary{background:linear-gradient(100deg,#ef7a2d,#c026d3)!important;box-shadow:0 5px 0 #86198f!important}
+.field select,.field input,.field textarea{width:100%}
+body.role-admin .sidebar{background:linear-gradient(180deg,#1e293b,#0f172a)!important;box-shadow:12px 0 40px rgba(15,23,42,.4)!important}
+body.role-admin .welcome{background:linear-gradient(115deg,#1e293b,#4338ca 60%,#7c3aed)!important;box-shadow:0 18px 36px #4338ca33!important}
+body.role-admin .mobilebar{background:#0f172a}
+body.role-admin .btn.primary{background:linear-gradient(100deg,#4338ca,#7c3aed)!important;box-shadow:0 5px 0 #312e81!important}
+#adminLogin.hidden{display:none!important}
+.panel.wide{max-width:900px!important;width:100%}
+#planStep .plan.picked{outline:3px solid #7c3aed;transform:none}
+#planStep .plan-grid{grid-template-columns:repeat(2,1fr)}
+@media(min-width:1100px){#planStep .plan-grid{grid-template-columns:repeat(4,1fr)}}
